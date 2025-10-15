@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Draughtz Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Draughtz Demo</h1>
+
+  <!-- TOP CONTROLS -->
+  <div class="top-row controls">
+    <button id="rulesBtn">Rules</button>
+    <button id="restartBtn">Restart Demo</button>
+    <button id="aiToggleBtn">AI: On</button>
+    <select id="difficulty" style="display:none;">
+      <option value="Easy" selected>AI Easy</option>
+      <option value="Medium">AI Medium</option>
+      <option value="Hard">AI Hard</option>
+    </select>
+  </div>
+
+  <!-- GAME AREA -->
+  <div class="game-area">
+    <!-- BOARD -->
+    <div id="board-wrapper">
+      <div id="board"></div>
+    </div>
+
+    <!-- SIDE PANEL -->
+    <div class="side">
+      <div class="panel">
+        <h3>Scores</h3>
+        <div class="score" id="redScore">Player 1: 0</div>
+        <div class="score" id="blackScore">Player 2: 0</div>
+        <div class="turn" id="turn">Player 1's Turn</div>
+      </div>
+
+      <!-- COLOR PICKERS (DISABLED IN DEMO) -->
+      <div class="panel color-picker">
+        <h3>Player 1 Color</h3>
+        <div class="color-option" data-color="#ff4d4d" style="background:#ff4d4d;pointer-events:none;"></div>
+        <div class="color-option" data-color="#800080" style="background:#800080;pointer-events:none;"></div>
+        <div class="color-option" data-color="#00ff00" style="background:#00ff00;pointer-events:none;"></div>
+        <div class="color-option" data-color="#ff69b4" style="background:#ff69b4;pointer-events:none;"></div>
+      </div>
+
+      <div class="panel color-picker">
+        <h3>Player 2 Color</h3>
+        <div class="color-option" data-color="#000000" style="background:#000000;pointer-events:none;"></div>
+        <div class="color-option" data-color="#ffff00" style="background:#ffff00;pointer-events:none;"></div>
+        <div class="color-option" data-color="#00ffff" style="background:#00ffff;pointer-events:none;"></div>
+        <div class="color-option" data-color="#c0c0c0" style="background:#c0c0c0;pointer-events:none;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RULES MODAL -->
+  <div class="modal" id="rulesModal">
+    <div class="modal-content">
+      <h2>Game Rules</h2>
+      <p>
+        Click a piece to select it, then click a highlighted square to move.
+        Jump over opponent pieces to capture them. Reach the opposite side to promote your piece to King.
+        AI is limited to Easy in this demo.
+      </p>
+      <button id="closeRules">Close</button>
+    </div>
+  </div>
+
+  <!-- ENDGAME / DEMO OVERLAY -->
+  <div id="endgame-overlay"></div>
+
+  <!-- DEMO SCRIPT -->
+  <script src="demo-script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
